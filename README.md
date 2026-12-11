@@ -1,127 +1,25 @@
 <div align="center">
 
-# Tori
+# Tsukina ✦
 
-**Reina-Kousaka1**
-
-Developer from Germany · Backend · Discord Bots · Databases · Language & Runtime Engineering
-
-*Most of my projects start small. This has not worked out so far.*
+**Backend engineering · Databases · Discord bots**  
+星明かりの開発室 · *A little workshop under the stars*
 
 </div>
 
----
+I’m a developer based in Germany. I build small storage engines, Discord bots, and tools that make them easier to run. I’m particularly interested in what happens when writes overlap, a process stops halfway through a job, or a backup actually has to be restored.
 
-## Current focus
+## What I’m building
 
-### [Molly](https://github.com/Reina-Kousaka1/Molly)
+- **[SeaWorld DB](https://github.com/tsukinahoshino/seaworld.db)** · An embedded document database in Rust. It stores nested documents in a local file, with transactions, snapshots, and recovery after a process crash.
+- **[NekoDB](https://github.com/tsukinahoshino/NekoDB)** · A Go database that combines encrypted storage with vector search. I work on persistence, checkpoints, and how the store behaves under concurrent load.
+- **[Neko‑Tori](https://github.com/tsukinahoshino/Neko-Tori)** · A Discord bot in Go. I use it to put backend ideas into practice, from integrations to keeping services predictable when something fails.
+- **[Tyvera](https://github.com/tsukinahoshino/Tyvera)** · An experimental programming language and runtime. It’s my place to explore static types, actors, and supervision.
 
-A Discord bot combining community features, moderation, economy, music and a growing preppy-themed virtual shopping experience.
+## How I work
 
-Currently expanding the retail catalog, product variants, inventory and personality systems. The V1.2 work is still in development; a larger catalog and runtime changes are **not** production releases yet.
+- **Storage:** write-ahead logs, crash recovery, concurrency, and backup and restore.
+- **Tools:** Rust, Go, Linux, Docker, and Git. I also work with TypeScript and C++ on bot projects.
+- **Release habits:** Write a test for the case that broke. Measure before calling anything faster. Document what still isn’t verified.
 
-`Lua` · `Luvit` · `Discord` · `SeaWorld DB`
-
-**Status:** Active development
-
----
-
-### [LuaJIT — experimental fork](https://github.com/Reina-Kousaka1/LuaJIT)
-
-An upstream-based LuaJIT fork exploring compatibility with newer Lua language features, with an initial focus on reproducible builds, regression tests and ARM64.
-
-This is **not yet a Lua 5.5-compatible runtime**. The upstream LuaJIT code and its original copyright and license notices remain credited to their respective authors.
-
-`C` · `LuaJIT` · `Compilers` · `ARM64`
-
-**Status:** Early research and development
-
----
-
-## Other projects
-
-### [Tori](https://github.com/Reina-Kousaka1/Tori)
-
-A long-running Discord bot project focused on backend systems, moderation, economy and music infrastructure.
-
-`Java` · `Discord` · `Lavalink`
-
-**Status:** Ongoing development
-
-### [Noélia](https://github.com/Reina-Kousaka1/Noelia)
-
-An independent ballet-themed Discord bot centered on gameplay, progression, academy systems and an in-game economy.
-
-`TypeScript` · `Eris` · `PostgreSQL`
-
-**Status:** Ongoing development
-
-### [SeaWorld DB](https://github.com/Reina-Kousaka1/seaworld.db)
-
-A Rust key-value database focused on durability, crash recovery, testing and reliable storage.
-
-`Rust` · `Storage` · `Reliability`
-
-**Status:** Iterative development
-
-### [PreppyDB](https://github.com/Reina-Kousaka1/PreppyDB)
-
-A separate database project with an emphasis on reliability, testing and a distinct identity.
-
-`Rust` · `Databases` · `Open Source`
-
-**Status:** In development
-
-### Tyvera
-
-An experimental programming language drawing on ideas from **Java**, **Elixir** and **C++**: static types, structured programming, actors, supervision, asynchronous tasks and lower-level runtime capabilities.
-
-Its evolving toolchain includes a lexer, parser, AST, type checker, interpreter and CLI.
-
-`Language Design` · `Actors` · `Compiler Tooling`
-
-**Status:** Long-term development — progressing when time allows, not production-ready
-
----
-
-## Stack
-
-**Languages & tooling**
-
-`Java` · `Lua` · `C` · `Rust` · `TypeScript` · `Ruby` · `Python` · `Elixir`
-
-**Infrastructure**
-
-`Linux` · `Docker` · `PostgreSQL` · `Redis` · `WiredTiger` · `Git` · `Raspberry Pi` · `Lavalink`
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Reina-Kousaka1&theme=transparent&hide_border=true&background=00000000&stroke=C4A7E7&ring=F5A9C7&fire=F5A9C7&currStreakNum=F5A9C7&sideNums=C4A7E7&currStreakLabel=F5A9C7&sideLabels=C4A7E7&dates=C4A7E7" alt="Tori's GitHub streak" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Reina-Kousaka1/Reina-Kousaka1/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Reina-Kousaka1/Reina-Kousaka1/output/github-contribution-grid-snake.svg" />
-  <img alt="Tori's contribution snake" src="https://raw.githubusercontent.com/Reina-Kousaka1/Reina-Kousaka1/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=Reina-Kousaka1&label=PROFILE+VIEWS&color=C4A7E7&style=flat-square" alt="Tori's profile views" />
-
-</div>
-
----
-
-<div align="center">
-
-**Germany**
-
-*Building things that have a suspicious tendency to get out of scope.*
-
-</div>
+I like quiet interfaces, Japanese-inspired design, and technical docs that get you to the first working example quickly.
